@@ -1,0 +1,526 @@
+<!--
+LSPD Wings Commander Website
+جاهز للنسخ داخل Visual Studio Code
+احفظ الملف باسم index.html
+-->
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>LSPD Wings Commander</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#07111f;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+width:100%;
+height:100%;
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
+url('https://images.unsplash.com/photo-1504215680853-026ed2a45def?q=80&w=2070');
+background-size:cover;
+background-position:center;
+z-index:-1;
+filter:blur(2px);
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero{
+background:rgba(5,15,30,.65);
+padding:60px;
+border-radius:25px;
+backdrop-filter:blur(10px);
+border:1px solid rgba(0,140,255,.3);
+box-shadow:0 0 40px rgba(0,119,255,.35);
+max-width:900px;
+}
+
+.hero h1{
+font-size:70px;
+color:#4ea8ff;
+margin-bottom:20px;
+text-shadow:0 0 20px #0077ff;
+}
+
+.hero h2{
+font-size:32px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+line-height:2;
+color:#d0d0d0;
+}
+
+nav{
+position:sticky;
+top:0;
+background:#081423;
+padding:15px;
+display:flex;
+justify-content:center;
+gap:20px;
+z-index:999;
+border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+padding:12px 22px;
+border-radius:12px;
+transition:.3s;
+font-weight:700;
+}
+
+nav a:hover{
+background:#0077ff;
+transform:translateY(-3px);
+}
+
+section{
+padding:80px 10%;
+}
+
+.card{
+background:rgba(8,18,35,.85);
+padding:35px;
+margin-bottom:50px;
+border-radius:25px;
+border:1px solid rgba(0,140,255,.2);
+box-shadow:0 0 25px rgba(0,119,255,.18);
+}
+
+.card img{
+width:100%;
+border-radius:20px;
+margin-bottom:25px;
+height:400px;
+object-fit:cover;
+}
+
+.title{
+font-size:40px;
+color:#4ea8ff;
+margin-bottom:25px;
+text-shadow:0 0 10px #0077ff;
+}
+
+.subtitle{
+font-size:28px;
+margin-top:25px;
+margin-bottom:15px;
+color:#88c6ff;
+}
+
+p{
+line-height:2;
+font-size:18px;
+color:#ddd;
+}
+
+ul{
+padding-right:20px;
+margin-top:10px;
+}
+
+li{
+margin-bottom:12px;
+line-height:2;
+font-size:18px;
+}
+
+.table{
+margin-top:25px;
+overflow:auto;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+padding:18px;
+border:1px solid rgba(255,255,255,.1);
+text-align:center;
+}
+
+th{
+background:#0077ff;
+}
+
+footer{
+padding:40px;
+text-align:center;
+background:#050d18;
+border-top:1px solid rgba(255,255,255,.08);
+}
+
+.glow{
+color:#4ea8ff;
+text-shadow:0 0 15px #0077ff;
+}
+
+.warning{
+background:#1b0f0f;
+padding:18px;
+border-right:5px solid red;
+margin-top:20px;
+border-radius:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+<h1>LSPD</h1>
+<h2>Wings Commander Division</h2>
+
+<p>
+نظام الوحدات العسكرية والتكتيكية الخاص بسيرفر فايف إم<br>
+تصميم احترافي باللون الأزرق الكحلي الداكن<br>
+جاهز للتطوير والتعديل داخل Visual Studio Code
+</p>
+
+</div>
+
+</header>
+
+<nav>
+
+<a href="#motor">Motor Unit</a>
+<a href="#air">Air Unit</a>
+<a href="#interceptor">Interceptor</a>
+<a href="#negotiation">Negotiation</a>
+<a href="#dispatch">Dispatch</a>
+
+</nav>
+
+<!-- MOTOR -->
+
+<section id="motor">
+
+<div class="card">
+
+<img src="c:\Users\Windows 11 Pro\Downloads\ChatGPT Image 17 مايو 2026، 12_58_05 م.png">
+
+<h1 class="title">MOTOR SYCLE UNIT</h1>
+
+<p>
+وحدة الدباب هي وحدة تكتيكية متخصصة بالدخول للأماكن الضيقة والمناورة السريعة وتمشيط المناطق باحترافية عالية.
+</p>
+
+<h2 class="subtitle">قوانين وقواعد التشغيل</h2>
+
+<ul>
+<li>يجب لبس اللبس المخصص قبل ركوب الدراجة</li>
+<li>في حال المطاردة مهمتك OFC 1 المسموح</li>
+<li>الالتزام بقواعد وسلوك وحدات الدراجة</li>
+</ul>
+
+<h2 class="subtitle">قواعد الاستجابة</h2>
+
+<ul>
+<li>لا تستجيب لبلاغات الاستيقاف الجنائي إلا إذا لم تكن هناك وحدات أخرى</li>
+<li>موقعك يجب أن يكون خلف الدورية الطالبة للدعم</li>
+<li>وحدة دعم استراتيجي وليست وحدة مطاردات سريعة</li>
+<li>يفضل الاستجابة مع دباب أو سيارة صغيرة</li>
+</ul>
+
+<h2 class="subtitle">قواعد إضافية هامة</h2>
+
+<ul>
+<li>لا تكون الوحدة الأولى في المطاردة</li>
+<li>يفضل أن تكون الوحدة الثانية أو الثالثة</li>
+</ul>
+
+<div class="warning">
+⚠️ يمنع استخدام دباب لا يعود لك بدون إذن — وفي حال الأخذ بدون إذن يتم محاسبة الشخص وقد يصل للطرد
+</div>
+
+<h2 class="subtitle">الاستيقاف الإجباري</h2>
+
+<ul>
+<li>السرعة أقل من 40 كم/س</li>
+<li>الاقتراب من جهة اليسار ثم النزول</li>
+</ul>
+
+<h2 class="subtitle">أرقام اللبس</h2>
+
+<div class="table">
+
+<table>
+
+<tr>
+<th>القطعة</th>
+<th>الرقم</th>
+<th>Texture</th>
+</tr>
+
+<tr>
+<td>Jackets</td>
+<td>870</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Shirt</td>
+<td>300</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Body Armor</td>
+<td>241</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Hands</td>
+<td>102</td>
+<td>8</td>
+</tr>
+
+<tr>
+<td>Legs</td>
+<td>121</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Shoes</td>
+<td>13</td>
+<td>0</td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- AIR UNIT -->
+
+<section id="air">
+
+<div class="card">
+
+<img src="c:\Users\Windows 11 Pro\Pictures\Screenshots\Screenshot 2026-05-17 125550.png">
+
+<h1 class="title">AIR UNIT</h1>
+
+<p>
+وحدة استطلاعية لمساندة الوحدات الأرضية ولها أهمية كبيرة في البلاغات بعد الدسباتش، ويكون مع سائق الـ Air ship محدث يقوم بتحديث الحالة.
+</p>
+
+<h2 class="subtitle">متطلبات اللبس والتجهيز</h2>
+
+<ul>
+<li>يجب لبس اللبس المخصص قبل ركوب الـ Air ship</li>
+<li>يجب وجود مرافق للتحديث وضبط الكام</li>
+</ul>
+
+<h2 class="subtitle">قواعد التبليغ والتواصل</h2>
+
+<ul>
+<li>يستلم مساعد الطيار كامل الراديو والتحديث</li>
+<li>يتم التبليغ كل 10 ثواني تقريباً</li>
+<li>عند خروج Air ship 2 يتم إصدار البلاغات كـ Air ship 1 + Air ship 2</li>
+</ul>
+
+<h2 class="subtitle">قواعد السلامة والتشغيل</h2>
+
+<ul>
+<li>يمنع النزول من الهليكوبتر للدخول في إطلاق نار</li>
+<li>يمنع استعمال مراوغات خطيرة بدون داعٍ</li>
+<li>يجب الهبوط بهدوء</li>
+<li>التأكد دائماً من كمية الوقود</li>
+</ul>
+
+<h2 class="subtitle">أماكن الهبوط</h2>
+
+<ul>
+<li>✓ المسموح: Heli Pad</li>
+<li>✗ الممنوع: الشوارع - فوق البيوت - مواقف السيارات</li>
+</ul>
+
+</div>
+
+</section>
+
+<!-- INTERCEPTOR -->
+
+<section id="interceptor">
+
+<div class="card">
+
+<img src="c:\Users\Windows 11 Pro\Pictures\Screenshots\Screenshot 2026-05-17 130057.png">
+
+<h1 class="title">INTERCEPTOR UNITS</h1>
+
+<p>
+وحدة المركبات السريعة هي وحدة متخصصة في المطاردات عالية السرعة والتعامل مع الحالات الخطرة.
+</p>
+
+<h2 class="subtitle">قواعد وسلوك الوحدة</h2>
+
+<ul>
+<li>تعتبر وحدة دعم أساسي في المطاردات</li>
+<li>الحفاظ على مسافة آمنة أثناء المطاردة</li>
+<li>التنسيق مع باقي الوحدات</li>
+<li>التحديث المستمر عبر الراديو</li>
+<li>إعطاء الأولوية لسلامة الأرواح</li>
+</ul>
+
+<h2 class="subtitle">متى يتم الاستخدام</h2>
+
+<ul>
+<li>المطاردات عالية السرعة</li>
+<li>الحالات الخطرة</li>
+<li>دعم الوحدات الأرضية</li>
+</ul>
+
+<h2 class="subtitle">المحظورات</h2>
+
+<ul>
+<li>استخدام المركبة لأغراض غير رسمية</li>
+<li>القيادة المتهورة</li>
+<li>أي مخالفة تعرض صاحبها للمحاسبة</li>
+</ul>
+
+</div>
+
+</section>
+
+<!-- NEGOTIATION -->
+
+<section id="negotiation">
+
+<div class="card">
+
+<img src="c:\Users\Windows 11 Pro\Pictures\Screenshots\Screenshot 2026-05-17 130134.png">
+
+<h1 class="title">CRISIS NEGOTIATION TEAM</h1>
+
+<h2 class="subtitle">أساسيات التفاوض</h2>
+
+<ul>
+<li>التواصل</li>
+<li>الإقناع</li>
+<li>التخطيط</li>
+<li>التفكير الاستراتيجي</li>
+<li>العمل الجماعي والتعاون</li>
+</ul>
+
+<h2 class="subtitle">كيفية التفاوض</h2>
+
+<p>
+السلام عليكم يا مواطن<br>
+معك المفاوض (اسمك) من (LSPD - SHERIFF - SASP)
+</p>
+
+<ul>
+<li>ذكر سبب التواجد</li>
+<li>طلب مستلزمات حياة الرهينة</li>
+<li>التنسيق مع المسعف</li>
+<li>التأكد من سلامة الرهائن</li>
+</ul>
+
+<div class="warning">
+⚠️ الهدف الأساسي هو حل الحالة بسلام وضمان سلامة الجميع
+</div>
+
+</div>
+
+</section>
+
+<!-- DISPATCH -->
+
+<section id="dispatch">
+
+<div class="card">
+
+<img src="c:\Users\Windows 11 Pro\Pictures\Screenshots\Screenshot 2026-05-17 130219.png">
+
+<h1 class="title">DISPATCH / 911 CALL</h1>
+
+<p>
+الدسباتش هو المحور الأساسي ومركز القيادة والتحكم لتنظيم الوحدات وتوجيهها للحالات.
+</p>
+
+<h2 class="subtitle">مهام الدسباتش</h2>
+
+<ul>
+<li>الرد على البلاغات</li>
+<li>توجيه الوحدات</li>
+<li>تعيين مسؤول للحالة</li>
+<li>متابعة سلامة الوحدات</li>
+<li>تنظيم البلاغات</li>
+<li>متابعة الكاميرات</li>
+<li>إعطاء الأولوية للحالات الكبرى</li>
+</ul>
+
+<h2 class="subtitle">المحظورات</h2>
+
+<ul>
+<li>عدم احترام الوحدات أو المواطنين</li>
+<li>رفض استلام الدسباتش بدون عذر</li>
+<li>ترك الدسباتش بدون إذن</li>
+</ul>
+
+<div class="warning">
+⚠️ الدسباتش هو واجهة القسم ويجب التمثيل باحترافية كاملة
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2 class="glow">LSPD Wings Commander</h2>
+
+<p style="margin-top:15px;">
+Honor • Control • Response
+</p>
+
+</footer>
+
+</body>
+</html>
